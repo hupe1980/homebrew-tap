@@ -1,9 +1,9 @@
 class ClsEedi < Formula
   desc "Inspect CLS.EEDI grid controls and device state"
   homepage "https://crates.io/crates/cls-eedi"
-  url "https://static.crates.io/crates/cls-eedi/cls-eedi-0.1.0.crate"
-  version "0.1.0"
-  sha256 "28b44c85a648da6ac0a754b239f141e2982dd618278dbb1641930b98e75afd8e"
+  url "https://static.crates.io/crates/cls-eedi/cls-eedi-0.2.0.crate"
+  version "0.2.0"
+  sha256 "f17e9beea727055cb163e8dd7718f293888bc5a08ddd571626ec8c7602a09ff5"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
