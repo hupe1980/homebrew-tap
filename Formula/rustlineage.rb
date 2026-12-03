@@ -55,6 +55,7 @@ class Rustlineage < Formula
        "job":{"namespace":"brew","name":"test"},"producer":"https://brew.sh",
        "schemaURL":"https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent"}
     JSON
-    assert_match "1 valid", pipe_output("#{bin}/rustlineage check", event.delete("\n"), 0)
+    # One line per event on stdout; the summary goes to stderr.
+    assert_match "START brew/test", pipe_output("#{bin}/rustlineage check", event.delete("\n"), 0)
   end
 end
