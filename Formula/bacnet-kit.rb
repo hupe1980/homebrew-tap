@@ -1,9 +1,9 @@
 class BacnetKit < Formula
-  desc "Commission BACnet devices and inspect MS/TP frames"
-  homepage "https://crates.io/crates/bacnet-kit"
-  url "https://static.crates.io/crates/bacnet-kit/bacnet-kit-0.1.0.crate"
-  version "0.1.0"
-  sha256 "4c1e373638b5f4239985d2e2a00930765d9ec9282ad9ebfaa906e5e1dbaf0d41"
+  desc "Find, read and command BACnet devices"
+  homepage "https://hupe1980.github.io/bacnet-kit/"
+  url "https://static.crates.io/crates/bacnet-kit/bacnet-kit-0.2.0.crate"
+  version "0.2.0"
+  sha256 "71454e6e8672095eaa50ceec20d0389c3fb3d6f0f17ef7e4d3e33598c97f418c"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
